@@ -1,6 +1,6 @@
 # Pack Diagnostic Music
 
-**Dix effets de mixage et de mastering, gratuits, dans un seul installateur Windows.**
+**Treize effets de mixage et de mastering, gratuits, dans un seul installateur Windows.**
 *Made By Diagnostic Music (Khus)*
 
 ### [Télécharger le pack](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/latest)
@@ -9,11 +9,14 @@
 
 | Effet | À quoi il sert |
 |---|---|
-| **Potal** | Compresseur, son de micros de studio, adoucisseur |
+| **Potal** | Compresseur, micros de studio, adoucisseur |
+| **Renndin** | Compresseur multibande, mixage et mastering |
 | **Laabal** | Égaliseur |
 | **CELLAL** | Égaliseur intelligent avec assistant |
-| **Denoise** | Enlève le souffle, les bruits et l'écho |
+| **Deƴƴin** | Enlève le souffle, les bruits et l'écho |
 | **Deesser** | Calme les sifflantes et les aigus durs |
+| **Weeyo** | Réverbération fluide, cinq espaces |
+| **Oolel** | Delay au tempo, ping-pong, mots lancés |
 | **KoraVox** | Autotune, harmonies, doublages et chœurs |
 | **YO WELL** | Studio vocal complet avec autotune |
 | **Koddé e Kossam** | Métamorphose la voix, talkbox, foule |
@@ -21,6 +24,12 @@
 | **MBAAWKA** | Suite de mastering |
 
 ![Le choix des effets](images/choix.jpg)
+
+| Renndin | Weeyo |
+|---|---|
+| ![Renndin](images/renndin.jpg) | ![Weeyo](images/weeyo.jpg) |
+| **Oolel** | **Deƴƴin** |
+| ![Oolel](images/oolel.jpg) | ![Deƴƴin](images/deyyin.jpg) |
 
 ## Compatibilité
 Windows 10 et 11, effets VST3 en 32 et 64 bits : Cubase, Nuendo, FL Studio, Ableton Live, Studio One, Reaper et tout logiciel de musique qui lit les VST3.
