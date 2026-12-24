@@ -1,1 +1,1 @@
-5a72a66c392401ff8cc0a49b49b361d18881280704fea9cd7b333778aeb74189  Daangel-Am-Weli-1.0.0-Windows-Setup.exe
+62891778ddf4a43f7fcaf4cffa307e8dee04251728ba12eeeda71c772a1dc387  Daangel-Am-Weli-1.0.1-Windows-Setup.exe

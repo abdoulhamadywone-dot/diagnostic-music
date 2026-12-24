@@ -14,4 +14,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           sha256sum -c SHA256.txt
-          gh release create daangel-v1.0.0 Daangel-Am-Weli-1.0.0-Windows-Setup.exe --target main --title "Daangel Am Weli 1.0.0" --notes-file NOTES.md --latest=false
+          gh release create daangel-v1.0.1 Daangel-Am-Weli-1.0.1-Windows-Setup.exe --target main --title "Daangel Am Weli 1.0.1" --notes-file NOTES.md --latest=false

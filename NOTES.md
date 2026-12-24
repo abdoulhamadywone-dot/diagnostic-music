@@ -1,9 +1,10 @@
-## Daangel Am Weli 1.0.0
+## Daangel Am Weli 1.0.1
 
 *Made By Diagnostic Music (Khus)*
 
-Le mix d'une voix chantée dans un seul effet : Justesse (autotune), Mélangeur de voix, Vocodeur, DSR, Égaliseur, Compresseur, Couleur, Filtres de voix, Doubleur, Écho et Espace. Un assistant règle la voix, BRUT / TRAITÉ compare au même volume, 34 préréglages.
+- **Nouvel installateur animé**, propre à Daangel Am Weli et séparé du Pack Diagnostic Music.
+- **Craquements** : la fenêtre utilise environ dix fois moins de processeur et le moteur un tiers de moins. Le son est le même.
+- La fenêtre continue de s'afficher et se ferme sans attendre, même si l'écran ne donne pas son rythme (bureau à distance, écran éteint).
+- Daangel Am Weli a maintenant ses propres mises à jour.
 
-**Installation** : téléchargez `Daangel-Am-Weli-1.0.0-Windows-Setup.exe` ci-dessous, fermez votre logiciel de musique, puis lancez-le. Windows 10 et 11, VST3 en 32 et 64 bits.
-
-Cet installateur contient seulement Daangel Am Weli. Les treize autres effets sont dans le [pack](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/latest).
+**Installation** : téléchargez `Daangel-Am-Weli-1.0.1-Windows-Setup.exe`, fermez votre logiciel de musique, puis lancez-le. Il remplace la version 1.0.0, vos réglages sont gardés. Windows 10 et 11, VST3 en 32 et 64 bits.
