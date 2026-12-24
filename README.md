@@ -7,6 +7,17 @@
 
 ![Le Pack Diagnostic Music](images/accueil.jpg)
 
+## Nouveau : Daangel Am Weli
+**Le mix d'une voix chantée dans un seul effet** : autotune, mélangeur de voix, vocodeur, DSR, égaliseur, compresseur, couleur, filtres, doubleur, écho et espace.
+
+### [Télécharger Daangel Am Weli](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/download/daangel-v1.0.0/Daangel-Am-Weli-1.0.0-Windows-Setup.exe)
+
+![Daangel Am Weli](images/daangel.jpg)
+
+Il s'installe seul, à côté du pack. Il entrera dans la prochaine version du pack.
+
+## Les effets du pack
+
 | Effet | À quoi il sert |
 |---|---|
 | **Potal** | Compresseur, micros de studio, adoucisseur |
