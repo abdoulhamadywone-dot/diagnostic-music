@@ -1,0 +1,18 @@
+# The branch "installer" receives the tested installer; it becomes the version offered to everybody.
+name: Publish
+on:
+  push:
+    branches: [ installer ]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(ls Pack-Diagnostic-Music-*-Windows-Setup.exe | sed -E 's/.*Music-([0-9.]+)-Windows.*/\1/')
+          sha256sum -c SHA256.txt
+          gh release create "v$v" Pack-Diagnostic-Music-$v-Windows-Setup.exe --target main --title "Pack Diagnostic Music $v" --notes-file NOTES.md --latest

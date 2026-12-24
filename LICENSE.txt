@@ -1,0 +1,25 @@
+PACK DIAGNOSTIC MUSIC
+Contrat de licence utilisateur
+
+Copyright (c) 2026 Diagnostic Music (Khus), Nouakchott, Mauritanie. Tous droits réservés.
+
+1. Ce que vous pouvez faire
+Vous pouvez télécharger, installer et utiliser gratuitement les effets du Pack Diagnostic Music sur vos ordinateurs, pour vos projets personnels et professionnels. Les musiques que vous faites avec les effets vous appartiennent entièrement : vous pouvez les vendre et les diffuser sans rien demander ni rien payer.
+
+2. Ce que vous ne pouvez pas faire
+Sans l'accord écrit de Diagnostic Music, il est interdit de vendre ou de louer les effets, de les modifier, de les redistribuer sous un autre nom ou dans un autre installateur, d'en retirer les mentions d'auteur, et de décompiler ou de reconstituer leur code, sauf dans les cas où la loi l'autorise malgré cette interdiction. Vous pouvez partager librement l'adresse de téléchargement officielle.
+
+3. Internet et vie privée
+Les effets fonctionnent sans Internet. Quand l'ordinateur est connecté, ils demandent seulement quelle est la dernière version du pack ; aucune donnée personnelle ni aucun son n'est envoyé. Cette vérification peut être désactivée dans le menu de la version de chaque effet.
+
+4. Garantie
+Les effets sont fournis en l'état, sans garantie. Dans les limites permises par la loi, Diagnostic Music n'est pas responsable des dommages liés à leur utilisation. Enregistrez toujours une copie de vos projets.
+
+5. Éléments d'autres auteurs
+Le pack contient les éléments suivants, qui gardent leur propre licence. Les textes complets se trouvent dans le fichier « Notices.txt » installé avec le pack.
+JUCE (c) Raw Material Software Limited.
+VST 3 SDK (c) Steinberg Media Technologies GmbH, licence MIT.
+RNNoise (c) Jean-Marc Valin, Amazon, Mozilla, Xiph.Org Foundation, Mark Borgerding, licence BSD (YO WELL).
+YAMNet (c) The TensorFlow Authors, licence Apache 2.0 (Denoise).
+Poppins (c) The Poppins Project Authors, licence SIL Open Font (installateur).
+VST est une marque de Steinberg Media Technologies GmbH, déposée en Europe et dans d'autres pays.
