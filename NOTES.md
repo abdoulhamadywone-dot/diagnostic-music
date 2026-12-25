@@ -1,9 +1,11 @@
-## Daangel Am Weli 1.0.2
+## Dingiral Hip-Hop 1.0.0
 
 *Made By Diagnostic Music (Khus)*
 
-- **Corrigé** : l'installateur et l'effet 1.0.1 ne démarraient pas (« point d'entrée de procédure TaskDialogIndirect introuvable »).
-- Installateur animé, propre à Daangel Am Weli et séparé du Pack Diagnostic Music.
-- Contre les craquements : la fenêtre utilise environ dix fois moins de processeur et le moteur un tiers de moins. Le son est le même.
+Le rack de studio d'une voix rap, dans un seul effet. Sans autotune.
 
-**Installation** : téléchargez `Daangel-Am-Weli-1.0.2-Windows-Setup.exe`, fermez votre logiciel de musique, puis lancez-le. Il remplace les versions précédentes, vos réglages sont gardés. Windows 10 et 11, VST3 en 32 et 64 bits.
+- Douze appareils : nettoyage, DSR double, poitrine, frappe, compresseur double, écrasé, lampe et bande, velours, air et largeur, backeur, punchline, pièce.
+- **Punchline** lance le dernier mot de la phrase dans le tempo. **Backeur** double seulement les mots appuyés. **Place dans l'instru** écarte l'instru là où la voix parle.
+- 33 préréglages, un assistant qui règle le rack en 8 secondes, un retard de 1,5 ms.
+
+**Installation** : téléchargez `Dingiral-Hip-Hop-1.0.0-Windows-Setup.exe`, fermez votre logiciel de musique, puis lancez-le. Windows 10 et 11, VST3 en 32 et 64 bits.

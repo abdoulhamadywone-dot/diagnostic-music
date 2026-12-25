@@ -1,4 +1,3 @@
-# An effect published alone, before the pack that contains it: never marked "latest", the effects look for the pack there.
 name: Publish
 on:
   push:
@@ -14,6 +13,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           sha256sum -c SHA256.txt
-          gh release create daangel-v1.0.2 Daangel-Am-Weli-1.0.2-Windows-Setup.exe --target main --title "Daangel Am Weli 1.0.2" --notes-file NOTES.md --latest=false
-          printf 'Cette version ne démarre pas sur Windows (« point d’entrée TaskDialogIndirect introuvable »). Prenez la **[version 1.0.2](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/tag/daangel-v1.0.2)**.\n' > old.md
-          gh release edit daangel-v1.0.1 --prerelease --title "Daangel Am Weli 1.0.1 (retirée)" --notes-file old.md
+          gh release create dingiral-v1.0.0 Dingiral-Hip-Hop-1.0.0-Windows-Setup.exe --target main --title "Dingiral Hip-Hop 1.0.0" --notes-file NOTES.md --latest=false
