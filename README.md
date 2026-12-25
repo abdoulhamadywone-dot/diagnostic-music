@@ -10,7 +10,7 @@
 ## Nouveau : Daangel Am Weli
 **Le mix d'une voix chantée dans un seul effet** : autotune, mélangeur de voix, vocodeur, DSR, égaliseur, compresseur, couleur, filtres, doubleur, écho et espace.
 
-### [Télécharger Daangel Am Weli](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/download/daangel-v1.0.1/Daangel-Am-Weli-1.0.1-Windows-Setup.exe)
+### [Télécharger Daangel Am Weli](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/download/daangel-v1.0.2/Daangel-Am-Weli-1.0.2-Windows-Setup.exe)
 
 ![Daangel Am Weli](images/daangel.jpg)
 
