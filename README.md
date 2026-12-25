@@ -7,7 +7,16 @@
 
 ![Le Pack Diagnostic Music](images/accueil.jpg)
 
-## Nouveau : Daangel Am Weli
+## Nouveau : Dingiral Hip-Hop
+**Le rack de studio d'une voix rap, dans un seul effet** : douze appareils, DSR double, chaleur, punch, velours, backeur et punchline. Sans autotune.
+
+### [Télécharger Dingiral Hip-Hop](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/download/dingiral-v1.0.0/Dingiral-Hip-Hop-1.0.0-Windows-Setup.exe)
+
+![Dingiral Hip-Hop](images/dingiral.jpg)
+
+Il a son propre installateur, séparé du pack.
+
+## Daangel Am Weli
 **Le mix d'une voix chantée dans un seul effet** : autotune, mélangeur de voix, vocodeur, DSR, égaliseur, compresseur, couleur, filtres, doubleur, écho et espace.
 
 ### [Télécharger Daangel Am Weli](https://github.com/abdoulhamadywone-dot/diagnostic-music/releases/download/daangel-v1.0.2/Daangel-Am-Weli-1.0.2-Windows-Setup.exe)
